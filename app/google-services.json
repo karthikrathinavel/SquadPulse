@@ -1,0 +1,86 @@
+{
+  "project_info": {
+    "project_number": "304363586961",
+    "project_id": "push1-16bfa",
+    "storage_bucket": "push1-16bfa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:304363586961:android:01204d74d1d91d34aec630",
+        "android_client_info": {
+          "package_name": "com.fbcloudmessage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCodGPv2yIOfhsvWDJz5vX4Vdaf_zZo7OI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:304363586961:android:92c4697245a4fb81aec630",
+        "android_client_info": {
+          "package_name": "com.karthik.myvideoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCodGPv2yIOfhsvWDJz5vX4Vdaf_zZo7OI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:304363586961:android:125eaa787ac242c9aec630",
+        "android_client_info": {
+          "package_name": "com.push1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCodGPv2yIOfhsvWDJz5vX4Vdaf_zZo7OI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:304363586961:android:60dc0760a1e38eb5aec630",
+        "android_client_info": {
+          "package_name": "com.vyawn.sdk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCodGPv2yIOfhsvWDJz5vX4Vdaf_zZo7OI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
